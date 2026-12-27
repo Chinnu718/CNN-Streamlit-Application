@@ -29,7 +29,7 @@ Results may differ slightly between computers.
 ```
 pip install tensorflow streamlit matplotlib numpy
 python CNN_Streamlit_Project.py
-streamlit run Chinmaya_SD_CNN_Streamlit_Project.py
+streamlit run CNN_Streamlit_Project.py
 ```
 The second command trains the model and saves the charts. The third opens the app.
 
